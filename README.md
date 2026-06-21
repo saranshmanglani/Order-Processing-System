@@ -1,3 +1,13 @@
+# Order Processing System
+
+## Overview
+
+The Order Processing System is a simple Low-Level Design (LLD) project implemented in Java that simulates the lifecycle of customer orders. The application allows users to create, search, cancel, and view orders through a console-based menu.
+
+A background scheduler automatically processes pending orders, demonstrating concurrency handling and thread-safe design.
+
+---
+
 ## Features
 
 * Create new orders with multiple items
@@ -25,7 +35,7 @@ An order can contain one or more `OrderItem` objects.
 
 ---
 
-### OrderProcessingSystem
+### OrderProcessingSystemMenu
 
 Console-based user interface.
 
